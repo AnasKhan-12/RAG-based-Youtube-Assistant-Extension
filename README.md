@@ -1,4 +1,4 @@
-# RAG Chrome Extension
+# RAG based Chrome Extension
 
 A simple Retrieval-Augmented Generation (RAG) based Chrome extension
 that allows users to ask questions about any webpage using LLMs.
