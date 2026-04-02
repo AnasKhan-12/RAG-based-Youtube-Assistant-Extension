@@ -33,7 +33,3 @@ that allows users to ask questions about any webpage using LLMs.
 -   Ask questions about any webpage
 -   Summarize articles
 -   Context-aware browsing assistant
-
-## Author
-
-AI/ML Engineer Project
