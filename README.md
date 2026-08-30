@@ -1,7 +1,7 @@
 # RAG based Chrome Extension
 
 A simple Retrieval-Augmented Generation (RAG) based Chrome extension
-that allows users to ask questions about any webpage using LLMs.
+that allows users to ask questions about any Youtube video using LLMs.
 
 ## Features
 
